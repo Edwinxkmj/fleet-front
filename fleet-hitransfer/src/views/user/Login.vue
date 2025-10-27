@@ -27,7 +27,7 @@
             size="large"
             :placeholder="$t('phoneNum')"
             :style="{width: 'calc(100% - 100px)'}"
-            v-decorator="['mobile', { initialValue: '15680978627', rules: [{required: true, message: ''}]}]"
+            v-decorator="['mobile', { rules: [{required: true, message: ''}]}]"
           />
         </a-input-group>
       </a-form-item>
